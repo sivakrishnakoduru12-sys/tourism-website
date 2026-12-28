@@ -1,6 +1,6 @@
 # Explore India - Tourism Website
 
-A simple, responsive tourism guide website inspired by [Incredible India](https://www.incredibleindia.org), built with **HTML** and **CSS**.
+A simple, responsive tourism guide website built with **HTML** and **CSS**.
 
 ## Features
 - **Navigation Bar** – Sticky menu with smooth scrolling to every section
@@ -16,3 +16,4 @@ explore-india/
 ├── Tourism App.html
 ├── style.css
 └── README.md
+
